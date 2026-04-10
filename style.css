@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background: blue;
+    color: white;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 0 10px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* HERO */
+.hero {
+    background: lightgray;
+    text-align: center;
+    padding: 50px;
+}
+
+.hero button {
+    margin: 10px;
+    padding: 10px 20px;
+    background: blue;
+    color: white;
+    border: none;
+}
+
+.hero .secondary {
+    background: gray;
+}
+
+/* FEATURES */
+#features {
+    padding: 30px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    padding: 20px;
+    background: lightgray;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+/* ABOUT */
+#about {
+    padding: 30px;
+    text-align: center;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery img {
+    width: 30%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* BENEFITS */
+#benefits {
+    padding: 30px;
+    text-align: center;
+}
+
+/* TESTIMONIALS */
+.testimonial {
+    margin: 15px;
+    padding: 15px;
+    background: lightgray;
+}
+
+/* CONTACT */
+#contact {
+    padding: 30px;
+    text-align: center;
+}
+
+form input, form textarea {
+    width: 80%;
+    margin: 10px;
+    padding: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: blue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        flex-direction: column;
+    }
+}
